@@ -1,8 +1,6 @@
 import os
 _SYSNAME = os.uname().sysname
 
-print(_SYSNAME)
-
 if _SYSNAME == 'rp2':
     from machine import Pin
     import micropython
